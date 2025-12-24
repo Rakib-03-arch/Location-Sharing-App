@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "178277611796",
+    "project_id": "job3-rakib-hasan",
+    "storage_bucket": "job3-rakib-hasan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178277611796:android:95db8c61ed1a828b802a01",
+        "android_client_info": {
+          "package_name": "com.example.job3rakibhasan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUiHKOCeZGCDBUsJ3k6aSEtalrwue0CEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
